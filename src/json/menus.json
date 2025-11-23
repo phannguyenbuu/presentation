@@ -1,0 +1,7 @@
+[
+  { "index":"A", "title": "TOWNSHIP", "description":" OPERATION STRATEGY", "href": "township" , "choices": [] },
+  { "index":"B","title": "PROPOSAL","description": " 4% PROVISION AS LUMP SUM", "href": "proposal" , "choices": [] },
+  
+  { "index":"C","title": "NEXT STEP", "description":"ACTION PLAN", "href": "discount", "choices": [] },
+  { "index":"D","title": "CONCLUSION", "description":"THE STRATEGIC ADVANTAGES","href": "conclusion", "choices": [] }
+]

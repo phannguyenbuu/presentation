@@ -1,0 +1,19 @@
+.link-hover {
+  color: white;
+  text-align: center;
+  font-size: 12px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  white-space: nowrap;
+  padding-top: 10px;
+}
+
+.link-hover:hover {
+  padding: 5px 20px;
+  
+  color: #54b3d6;
+  background: #747474;
+  text-decoration: underline;
+  cursor: pointer;
+}
